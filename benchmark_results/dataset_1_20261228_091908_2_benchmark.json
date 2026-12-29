@@ -1,0 +1,15 @@
+{
+  "expected_frames": 120,
+  "dataset": "dataset_1",
+  "processed_frames": 120,
+  "completion_rate": 100.0,
+  "target_fps": 30,
+  "actual_streaming_fps": 28.471978309616258,
+  "fps_achievement": 94.90659436538753,
+  "elapsed_seconds": 4.179548,
+  "engine_fps": 79.43216592320368,
+  "average_processing_time_ms": 12.58935833333333,
+  "minimum_processing_time_ms": 4.531,
+  "maximum_processing_time_ms": 31.166,
+  "p95_processing_time_ms": 28.886
+}
